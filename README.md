@@ -19,7 +19,7 @@ const triHuynhMinh = {
   focus:      ["AI-powered Web Apps", "Creative Frontend", "3D on the Web"],
   stack:      ["Next.js", "TypeScript", "Tailwind CSS", "Node.js", "MySQL"],
   exploring:  ["React Three Fiber", "WebXR / AR", "LLM APIs", "Shaders"],
-  goal:       "Freelance Indie Developer · $1k–3k/month",
+  goal:       "Freelance Indie Developer.",
   funFact:    "Tôi học tốt nhất bằng cách build thứ gì đó thật 🔨",
 };
 ```
